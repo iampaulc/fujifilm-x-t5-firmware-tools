@@ -1,0 +1,30 @@
+{
+  "model": "X-T5",
+  "slug": "x-t5",
+  "processor": "Unknown",
+  "file": "FWUP0030.DAT",
+  "version": "4.50",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "99b8b71607b5cc94435447b704427c780669b94758e8cc8ffbc136f0ced885f9",
+  "streams": [
+    {
+      "file": "stream_00_0x300274.bin",
+      "offsetHex": "0x300274",
+      "wordBits": 64,
+      "baseHex": "0x1101000",
+      "entryHex": "0x14d9b5c",
+      "gzName": "stream_00_0x300274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x820274.bin",
+      "offsetHex": "0x820274",
+      "wordBits": 64,
+      "baseHex": "0x28eb000",
+      "entryHex": "0x292ffa4",
+      "gzName": "stream_01_0x820274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
